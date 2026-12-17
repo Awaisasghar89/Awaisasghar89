@@ -52,12 +52,6 @@ I share my journey honestly: what I've built, what I'm still experimenting with,
   <img src="https://img.shields.io/badge/thread__id-2563EB?style=flat-square" alt="thread_id" />
 </p>
 
-## 📌 Featured Public Work
-
-- **[Blockchain Freelancing Platform](https://github.com/Awaisasghar89/blockchainfreelancing)** — Next.js frontend, Supabase backend, and n8n AI chatbot integration.
-- **[Todo List](https://github.com/Awaisasghar89/Todo_list)** — interactive task manager with CRUD operations and local storage using vanilla JavaScript.
-- **[Simon Says Game](https://github.com/Awaisasghar89/simon-says-game)** — memory game with dynamic level progression and responsive UI using HTML, CSS, and JavaScript.
-
 ## 🎯 Up Next
 
 - Finish the QnA Bot's Model Select feature
